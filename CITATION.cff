@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+title: "OEIS A269304: findings on the orbit-coalescence conjecture"
+type: software
+authors:
+  - alias: zim07
+abstract: >-
+  Lean 4 results, computations and dead ends for the conjecture attached to OEIS A269304
+  (step(n) = n + n/gpf(n) + 1: any two orbits eventually coincide). Kernel-checked: the conjecture is
+  equivalent to every orbit meeting the orbit of 1; it holds for all pairs of starts up to 10^4; the orbits of
+  1 and 336798560 share no term up to 10^13; no congruence invariant can separate two orbits. Computed:
+  336798560 is the least start not meeting the orbit of 1 up to 10^18, and 18 orbit families from starts up
+  to 10^12 stay pairwise apart up to 10^18.
+license: Apache-2.0
+repository-code: "https://github.com/zim07/a269304-findings"
+keywords:
+  - OEIS A269304
+  - greatest prime factor
+  - orbit coalescence
+  - Lean 4
+  - Mathlib
+  - formal verification

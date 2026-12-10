@@ -1,0 +1,7 @@
+# Lean build output and downloaded packages (from `lake exe cache get` / `lake build` in lean/)
+lean/.lake/
+# Python bytecode
+__pycache__/
+# Raw data from the Zenodo dataset, if unpacked into computations/ (see the README)
+computations/merges/logs/
+computations/classifier/out/

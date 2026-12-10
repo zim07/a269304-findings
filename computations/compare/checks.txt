@@ -1,0 +1,56 @@
+start 1: first term >= 6927163143813 is step^332595 = 6927163143813  (exact hit)
+start 336798560: first term >= 6927532255879 is step^306893 = 6927532255879  (exact hit)
+start 364168663: first term >= 395298307 is step^503 = 395298307  (exact hit)
+start 1: first term >= 395298307 is step^16385 = 395298307  (exact hit)
+start 364168665: first term >= 370582939 is step^107 = 370582939  (exact hit)
+start 336798560: first term >= 370582939 is step^200 = 370582939  (exact hit)
+start 116036679: first term >= 167172391 is step^1512 = 167172391  (exact hit)
+start 1: first term >= 167172391 is step^11998 = 167172391  (exact hit)
+start 348110037: first term >= 370582939 is step^133 = 370582939  (exact hit)
+  passed 10: clocks 0 5  lag 5
+  passed 100: clocks 0 23  lag 23
+  passed 1000: clocks 0 100  lag 100
+  passed 10000: clocks 0 288  lag 288
+  passed 100000: clocks 0 828  lag 828
+  passed 1000000: clocks 0 2245  lag 2245
+  passed 10000000: clocks 0 4685  lag 4685
+  passed 100000000: clocks 0 10307  lag 10307
+  passed 1000000000: clocks 0 22658  lag 22658
+MEET at 1596803797 clocks 226 26614
+  passed 10: clocks 0 1  lag 1
+  passed 100: clocks 0 2  lag 2
+  passed 1000: clocks 0 3  lag 3
+  passed 10000: clocks 0 4  lag 4
+  passed 100000: clocks 0 5  lag 5
+  passed 1000000: clocks 0 6  lag 6
+  passed 10000000: clocks 0 7  lag 7
+  passed 100000000: clocks 0 8  lag 8
+  passed 1000000000: clocks 0 6851  lag 6851
+  passed 10000000000: clocks 9976 28883  lag 18907
+  passed 100000000000: clocks 57626 78058  lag 20432
+MEET at 133355324701 clocks 66007 85763
+  passed 10: clocks 0 5  lag 5
+  passed 100: clocks 0 23  lag 23
+  passed 1000: clocks 0 100  lag 100
+  passed 10000: clocks 0 288  lag 288
+  passed 100000: clocks 0 828  lag 828
+  passed 1000000: clocks 0 2245  lag 2245
+  passed 10000000: clocks 0 4685  lag 4685
+  passed 100000000: clocks 0 10307  lag 10307
+  passed 1000000000: clocks 0 22658  lag 22658
+  passed 10000000000: clocks 9976 46690  lag 36714
+  passed 100000000000: clocks 57626 95858  lag 38232
+  passed 1000000000000: clocks 149421 191736  lag 42315
+no meeting <= 10000000000000 ; clocks 324063 368151 values 10000024670629 10002006654991
+  passed 10: clocks 1 0  lag -1
+  passed 100: clocks 2 0  lag -2
+  passed 1000: clocks 3 0  lag -3
+  passed 10000: clocks 4 0  lag -4
+  passed 100000: clocks 5 0  lag -5
+  passed 1000000: clocks 6 0  lag -6
+  passed 10000000: clocks 7 0  lag -7
+  passed 100000000: clocks 8 0  lag -8
+  passed 1000000000: clocks 6851 1441  lag -5410
+  passed 10000000000: clocks 28883 25779  lag -3104
+  passed 100000000000: clocks 78058 72983  lag -5075
+MEET at 133355324701 clocks 85763 81364

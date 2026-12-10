@@ -1,0 +1,9 @@
+orbit of 1 has 95858 terms <= 100000000000
+starts 1..100001 not meeting 1 within bound: 0 (hash size 195756)
+even non-source n=4
+R4.H1: even sources <= 100000: 49999, without witness: 0; even non-sources: 1
+R4.H2: odd sources <= 100000: 19701, without witness: 0; first odd sources: 1 11 23 27 35 47 51 53 59 67 79 83
+R1.H2 first core sources: 27 49 51 67 79 85 87 93 103 117 123 135
+R1.H2: core sources 8..100000: 16298, without witness m=7: 0
+R3.H1: antecedent-satisfying m <= 100000: 18415, without witness: 0; first: 12 20 24 28 36 40
+R3.H2: antecedent-satisfying m <= 100000: 5690, without witness: 0; first: 98 154 182 242 266 294

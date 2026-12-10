@@ -1,0 +1,19 @@
+
+Validation (trunks alive, model vs observed):
+  B=1e11: 14 trunks at 1e12 -> model 11.8 at 2.37e13 (observed 7)
+  B=1e11:  7 trunks at 2.37e13 -> model 6.80 at 1e18 (observed 7)
+  B=1e11: 80 trunks at 1.33e11 -> model 21.2 at 1e12 (observed 14)
+  B=1e10:  4 trunks at 1e11 -> model 3.62 at 1e12 (observed 2)
+  B=1e9:   3 trunks at 4.2e9 -> model 2.26 at 1e11 (observed 3)
+
+Calibration multiplier needed to reproduce observed merges:
+  B=1e11, 14 -> 7 over 1e12..2.37e13: x5.64
+  B=1e11, 80 -> 14 over 1.33e11..1e12: x1.72
+  B=1e10,  4 -> 2 over 1e11..1e12:     x11.35
+
+Fit: log10(collisions per decade) = 4.09 + -0.474*log10(h)  (h = 10^11..10^17)
+Expected collisions after 10^18 for one pair: 5.39e-05  => P(meet) ~ 5.39e-05
+(for comparison, after 10^13: 0.013)
+  with multiplier x3: expected collisions after 10^18 = 1.62e-04
+  with multiplier x10: expected collisions after 10^18 = 5.39e-04
+  with multiplier x30: expected collisions after 10^18 = 1.62e-03

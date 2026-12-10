@@ -1,0 +1,15 @@
+file run2000.txt: live trunks at quarter-decade marks:
+  1e12.5:108  1e13:39  1e13.5:29  1e14:27  1e14.5:26  1e15:25  1e15.5:24  1e16:23  1e16.5:23  1e17:23
+merge heights above 1e13 (log10): 13.00 13.07 13.07 13.16 13.21 13.23 13.29 13.37 13.39 13.48 13.73 13.84 14.04 14.67 15.04 15.84
+[1e13,1e15]: live 39 -> 25 (observed merges 14); model merges  M=1: 7.02  M=3: 15.43  M=10: 26.58
+      MLE M = 2.67  (68%: 1.97-3.58, 95%: 1.46-4.48; n=14, exposure 5.247)
+[1e13,1e17]: live 39 -> 23 (observed merges 16); model merges  M=1: 7.63  M=3: 16.39  M=10: 27.40
+      MLE M = 2.87  (68%: 2.16-3.77, 95%: 1.64-4.65; n=16, exposure 5.584)
+[1e15,1e17]: live 25 -> 23 (observed merges 2); model merges  M=1: 0.37  M=3: 1.07  M=10: 3.25
+      MLE M = 5.94  (68%: 2.13-13.71, 95%: 0.67-21.45; n=2, exposure 0.337)
+[1e12.5,1e13]: live 108 -> 39 (observed merges 69); model merges  M=1: 37.23  M=3: 65.99  M=10: 90.43
+      MLE M = 3.38  (68%: 2.97-3.83, 95%: 2.63-4.27; n=69, exposure 20.434)
+[1e12.25,1e13]: live 820 -> 39 (observed merges 781); model merges  M=1: 713.04  M=3: 780.65  M=10: 807.44
+      MLE M = 1.84  (68%: 1.77-1.90, 95%: 1.71-1.97; n=781, exposure 425.456)
+[1e14,1e17]: live 27 -> 23 (observed merges 4); model merges  M=1: 1.38  M=3: 3.74  M=10: 9.39
+      MLE M = 3.16  (68%: 1.66-5.64, 95%: 0.85-8.09; n=4, exposure 1.265)

@@ -1,0 +1,38 @@
+exit 1000000000001: 29 preimage(s) <= B: 875000000000 968750000000 992187500000 950000000000 987500000000 999218750000 999804687500 999951171875 995000000000 999921875000 999980468750 998000000000 999500000000 999200000000 999800000000 999987500000 999980000000 999995000000 999998750000 999968000000 999999200000 999999800000 999999950000 999999680000 999999920000 999999998750 999999872000 999999987200 999999999920
+  backward tree (<= B): complete, 29 nodes, least element 875000000000
+exit 1000000000005: 1 preimage(s) <= B: 999999999706
+  backward tree (<= B): complete, 1 nodes, least element 999999999706
+exit 1000000000037: 3 preimage(s) <= B: 999998343842 999999955274 999999999962
+  backward tree (<= B): complete, 3 nodes, least element 999998343842
+exit 1000000000045: 1 preimage(s) <= B: 999999988941
+  backward tree (<= B): complete, 2 nodes, least element 999999988930
+exit 1000000000049: 2 preimage(s) <= B: 999997626296 999999578774
+  backward tree (<= B): complete, 2 nodes, least element 999997626296
+exit 1000000000063: 2 preimage(s) <= B: 999999997101 999999999733
+  backward tree (<= B): complete, 16 nodes, least element 999816510862
+exit 1000000000089: 2 preimage(s) <= B: 999999887317 999999941749
+  backward tree (<= B): complete, 5 nodes, least element 999999883254
+exit 1000000000097: 4 preimage(s) <= B: 999926943404 999981735923 999996979532 999999897704
+  backward tree (<= B): complete, 4 nodes, least element 999926943404
+exit 1000000000165: 4 preimage(s) <= B: 999997943118 999999978067 999999997838 999999999746
+  backward tree (<= B): complete, 5 nodes, least element 999997943118
+exit 1000000000221: 3 preimage(s) <= B: 999999411538 999999974086 999999999862
+  backward tree (<= B): complete, 3 nodes, least element 999999411538
+exit 1000000000273: 1 preimage(s) <= B: 999999999726
+  backward tree (<= B): complete, 1 nodes, least element 999999999726
+exit 1000000000395: 1 preimage(s) <= B: 999999955807
+  backward tree (<= B): complete, 1 nodes, least element 999999955807
+exit 1000000000453: 1 preimage(s) <= B: 999999941714
+  backward tree (<= B): complete, 1 nodes, least element 999999941714
+exit 1000000001077: 2 preimage(s) <= B: 999999794622 999999932258
+  backward tree (<= B): complete, 2 nodes, least element 999999794622
+exit 1000000001267: 2 preimage(s) <= B: 999960189179 999999150389
+  backward tree (<= B): complete, 8 nodes, least element 999960189179
+exit 1000000001379: 1 preimage(s) <= B: 999999882889
+  backward tree (<= B): complete, 6 nodes, least element 999998298534
+exit 1009152495121: 1 preimage(s) <= B: 999978381528
+  backward tree (<= B): complete, 1 nodes, least element 999978381528
+
+real	0m0.006s
+user	0m0.004s
+sys	0m0.001s

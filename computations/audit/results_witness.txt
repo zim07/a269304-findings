@@ -1,0 +1,26 @@
+== core pair: 1 vs B=336798560
+336798560 = 2^5 * 5^1 * 7^3 * 17^1 * 19^2
+gpf(B)=19, B%2=0, B%4=0, B%32=0, preimages(m>=1)=0
+1 and B: no common term <= 10000000000000 (expected)
+R1.H2: first core element of orbit(B): step^[2] B = 354633853 (mod 6 = 1)
+R4.H1 at n=B: 1<=B, even, preimages=0 -> instance is exactly 'exists i j, step^[i] B = step^[j] 1'
+== R4.H2 witness n=342995315
+342995315 = 5^1 * 13^1 * 17^2 * 19^1 * 31^2
+odd=1, preimages(m>=1)=0
+342995314 = 2^1 * 61^1 * 109^1 * 25793
+n meets B: step^[176] n = step^[200] B = 370582939
+n: no common term with orbit of 1 <= 10000000000000
+== R3.H1 witness m=336798560 d=32
+4<=m:1 4|m:1 pow2:0 32|m:1 gpf(m)=19<32:1 prime(31):1
+m+1 meets 1: step^[8643] (m+1) = step^[25033] 1 = 1302124531
+m+1: no common term with orbit of B <= 10000000000000
+== R3.H2 witness m=345851506 d=98
+345851506 = 2^1 * 7^2 * 11^1 * 13^1 * 23^1 * 29^1 * 37
+4<=m:1 m%4=2 98|m:1 gpf(m)=37<98:1 prime(97):1
+  prime p=7 | m, p%4=3, p>=7
+  prime p=11 | m, p%4=3, p>=7
+  prime p=23 | m, p%4=3, p>=7
+m meets B: step^[39] m = step^[159] B = 365687299
+m: no common term with 1 <= 10000000000000
+m+1 meets 1: step^[254] (m+1) = step^[15944] 1 = 365800051
+m+1: no common term with B <= 10000000000000

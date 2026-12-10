@@ -1,0 +1,6 @@
+PR221940 R1.H2.R1.H2: first odd multiple of 3 (>=9) on orbit(B): step^[4] B = 354821841
+first element = 1 mod 6 (>=7) on orbit(B): step^[2] B = 354633853
+R5.H1 witness k=116036679 odd=1
+k meets 1: step^[1512] k = step^[11998] 1 = 167172391
+3k meets B: step^[133] (3k) = step^[200] B = 370582939
+R5.H2: odd n in [5,1000000]: 499998, without direct witness: 0 (k=1 works anyway when n ~ 1)
