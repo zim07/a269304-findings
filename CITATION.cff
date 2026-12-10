@@ -20,3 +20,14 @@ keywords:
   - Lean 4
   - Mathlib
   - formal verification
+references:
+  - type: data
+    title: "OEIS A269304: raw computational data on the orbit-coalescence conjecture"
+    authors:
+      - alias: zim07
+    doi: 10.5281/zenodo.25059986
+    url: "https://doi.org/10.5281/zenodo.25059986"
+    publisher:
+      name: Zenodo
+    year: 2026
+    license: CC-BY-4.0

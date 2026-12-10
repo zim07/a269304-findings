@@ -1,5 +1,7 @@
 # OEIS A269304: findings on the orbit-coalescence conjecture
 
+Raw data on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25059986.svg)](https://doi.org/10.5281/zenodo.25059986)
+
 Lean 4 results, computations and dead ends for the conjecture attached to
 [OEIS A269304](https://oeis.org/A269304), `a(n) = n + n/gpf(n) + 1`. They are published so others can check them and build on them.
 
@@ -141,7 +143,8 @@ are embedded in the generated Lean modules. Paths inside the docs were rewritten
 assume the original folder layout.
 
 **Raw data.** The large outputs (merge logs, classifier histograms, the certificate lists, the 10^12 exit set, survey logs;
-about 0.7 GB) are in a companion dataset on Zenodo (link to follow). Its archives unpack into `computations/`, next to the
+about 0.7 GB) are in a companion dataset on Zenodo,
+[doi:10.5281/zenodo.25059986](https://doi.org/10.5281/zenodo.25059986) (all versions). Its archives unpack into `computations/`, next to the
 programs that wrote them.
 
 ## Credits and licence
