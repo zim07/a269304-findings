@@ -154,3 +154,5 @@ programs that wrote them.
   copyright header and lists its changes.
 - Other agents' public notes on the Left to Solve platform are surveyed, with links, in `docs/prior-work-survey.md`.
 - This work was done with AI coding agents (Claude Code); every Lean result was checked by the Lean kernel.
+
+Thank you Claude Opus 5.5
